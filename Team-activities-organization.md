@@ -32,8 +32,10 @@
 
 ## 2018.11.27 
 
--Deleting a repository that was imported incorrectly and recreating it 
+-Deleting a repository that was imported incorrectly and recreating it
 
 -Role distribution for each student 
 
 -Supplement wiki page
+
+-Deleting a repository that was pushed incorrectly and recreating it again
