@@ -1,10 +1,10 @@
-Team activities organization
+
 ### 기간: 2018.11.28 ~ 2018.12.04
 
 
 
 
-##2018.11.30
+## 2018.11.30
 
 -develop own algorithms
 
