@@ -10,6 +10,10 @@
 
 - commit own algorithm directories and readme file
 
+## 2018.12.01
+
+- commit astar algorithm directory
+
 
 ## 2018.12.02
 
@@ -21,7 +25,10 @@
 
 - create project board
 
-- give right information to the team members who misunderstood the commit method.
+- give right information to the team members who misunderstood the commit method
+
+- add explanation about astar algorithmadd explanation about astar algorithm
+
 
 ## 2018.12.04
 
@@ -31,3 +38,4 @@
 
 - Resolving errors when make commit
 
+- commit bogo sorting directory and huffman coding directory
