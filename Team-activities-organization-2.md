@@ -6,28 +6,28 @@
 
 ## 2018.11.30
 
--develop own algorithms
+- develop own algorithms
 
--commit own algorithm directories and readme file
+- commit own algorithm directories and readme file
 
 
 ## 2018.12.02
 
--meeting
+- meeting
 
--Discuss how to create Github page
+- Discuss how to create Github page
 
 ## 2018.12.03
 
--create project board
+- create project board
 
--give right information to the team members who misunderstood the commit method.
+- give right information to the team members who misunderstood the commit method.
 
 ## 2018.12.04
 
--select team page theme and create page
+- select team page theme and create page
 
 - Discussion on team page components
 
--Resolving errors when make commit
+- Resolving errors when make commit
 
