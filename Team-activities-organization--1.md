@@ -32,7 +32,7 @@
 
 ## 2018.11.27 
 
--Deleting a repository that was imported incorrectly and recreating it
+-Deleting a repository that was imported incorrectly and recreating it(deleted repository)
 
 -[Role](https://github.com/orgs/18-2-SKKU-OSS/teams/2018-2-oss-l1/discussions/2) distribution for each student 
 
