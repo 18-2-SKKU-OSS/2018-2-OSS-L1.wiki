@@ -12,7 +12,7 @@
 
 -meeting
 
--Project Change: javascript algorithm
+-[Project Change](https://github.com/orgs/18-2-SKKU-OSS/teams/2018-2-oss-l1/discussions/1): javascript algorithm
 
 -[Discuss](https://github.com/orgs/18-2-SKKU-OSS/teams/2018-2-oss-l1/discussions) how we can contribute to this project
  
