@@ -12,6 +12,8 @@ README.ko-KR 보완
 
 알고리즘 설명 한글 번역
 
+팀 페이지 수정
+
 # 류민재
 ### 2015310965 / lminjae0313@gmail.com / MinjaeLyou
 
