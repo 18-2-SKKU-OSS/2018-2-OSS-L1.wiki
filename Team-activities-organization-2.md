@@ -43,3 +43,8 @@
 ## 2018.12.08
 
 - edit wierd grammar and supplement in explain of Read me ko
+- add Japaneses ReadMe 
+
+## 2018.12.09
+
+- add Italian ReadMe
