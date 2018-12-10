@@ -1,6 +1,6 @@
 
 ### 최창안(팀장)
-## 2012310793 / orist22@gmail.com / orist22
+# 2012310793 / orist22@gmail.com / orist22
 프로젝트 관리 및 업무 분배
 Add A-star Algorithm
 Add Lowest Common Ancestor Algorithm
@@ -8,11 +8,11 @@ README.ko-KR 보완
 알고리즘 설명 한글 번역
 
 ### 류민재
-## 2015310965 / lminjae0313@gmail.com / MinjaeLyou
+# 2015310965 / lminjae0313@gmail.com / MinjaeLyou
 Add Bogo/Bogobogo Sort
 
 ### 김윤지
-## 2016312595 / gunvo88@naver.com / yunjiyunji
+# 2016312595 / gunvo88@naver.com / yunjiyunji
 허프만 코딩 알고리즘 추가
 허프만 코딩 알고리즘 풀리퀘스트 생성
 팀 페이지 관리를 위한 gh-page branch 생성
@@ -21,7 +21,7 @@ Jekyll을 이용하여 팀 정적 페이지 생성
 위키 관리
 
 ### 김민기
-## 2014313107 / rlaalsrl7777@gmail.com / Minki-Kim95
+# 2014313107 / rlaalsrl7777@gmail.com / Minki-Kim95
 Team discussion 기능을 통한 프로젝트 생성전 discussion활동
 Add Sleep Sort algorithm
 EDIT and UPDATE ReadMe.ko-KR.md
@@ -29,7 +29,7 @@ ADD ReadMe.ja-JP.md
 ADD ReadMe.it-IT.md
 
 ### 김장영
-## 2014314068 / kjy276@naver.com / kjy276
+# 2014314068 / kjy276@naver.com / kjy276
 Add Bipartite Matching
 
 
