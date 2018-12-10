@@ -15,7 +15,7 @@
 - add Bipartite Matching 
 - edit wierd grammar and supplement in explain of Read me ko and [Pullrequest](https://github.com/trekhleb/javascript-algorithms/pull/260) to origin project
 - add Japaneses ReadMe and [pullrequest](https://github.com/18-2-SKKU-OSS/2018-2-OSS-L1/pull/29)
-- node_modules를 잘못하여 프로젝트에 올렸다 다시 내렸고, 해당 내용을 이슈로 등록
+- node_modules를 잘못하여 프로젝트에 올렸다 다시 내렸고, 해당 내용을 [이슈](https://github.com/18-2-SKKU-OSS/2018-2-OSS-L1/issues/31)로 등록
 
 ## 2018.12.09
 - add CCW algorithm
