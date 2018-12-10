@@ -14,10 +14,8 @@
 
 -Project Change: javascript algorithm
 
--Discuss how we can contribute to this project
+-[Discuss how we can contribute to this project](https://github.com/orgs/18-2-SKKU-OSS/teams/2018-2-oss-l1/discussions)
  
-[Discussion](https://github.com/orgs/18-2-SKKU-OSS/teams/2018-2-oss-l1/discussions)
-
 -Register ‘project change content’ in discussion board 
 
 -Project fork 
