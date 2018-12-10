@@ -38,4 +38,4 @@
 
 -Supplement [wiki page](https://github.com/18-2-SKKU-OSS/2018-2-OSS-L1/wiki)
 
--Deleting a repository that was pushed incorrectly and recreating it again
+-Deleting a repository that was pushed incorrectly and [recreating](https://github.com/18-2-SKKU-OSS/2018-2-OSS-L1) it again
