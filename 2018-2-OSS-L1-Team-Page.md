@@ -45,7 +45,7 @@ ADD ReadMe.ja-JP.md
 
 ADD ReadMe.it-IT.md
 
-위키 내용 정리
+위키 내용 정리 및 링크추가
 
 # 김장영
 ### 2014314068 / kjy276@naver.com / kjy276
