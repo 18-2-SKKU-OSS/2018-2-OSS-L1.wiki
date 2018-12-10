@@ -14,6 +14,7 @@
 - add sleepsort
 - edit wierd grammar and supplement in explain of Read me ko
 - add Japaneses ReadMe 
+- node_modules를 잘못하여 프로젝트에 올렸다 다시 내렸고, 해당 내용을 이슈로 등록
 
 ## 2018.12.09
 - add Italian ReadMe
