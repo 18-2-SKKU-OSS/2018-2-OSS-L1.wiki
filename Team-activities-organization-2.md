@@ -41,7 +41,7 @@
 - commit bogo sorting directory and huffman coding directory
 
 ## 2018.12.08
-
+- add sleepsort
 - edit wierd grammar and supplement in explain of Read me ko
 - add Japaneses ReadMe 
 
