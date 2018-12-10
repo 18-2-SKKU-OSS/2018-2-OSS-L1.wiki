@@ -34,4 +34,4 @@
 - 알고리즘 설명 문서 번역
 
 ## 2018.12.11
-- 한국어 번역 보강 및 일본어 번역 풀리퀘스트 accepted
+- 한국어 번역 보강 및 일본어 번역 풀리퀘스트 [accepted](https://github.com/18-2-SKKU-OSS/2018-2-OSS-L1/issues/40)
