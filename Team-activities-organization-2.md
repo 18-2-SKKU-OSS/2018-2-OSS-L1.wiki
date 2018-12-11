@@ -34,14 +34,14 @@
 
 - [meeting](https://github.com/18-2-SKKU-OSS/2018-2-OSS-L1/issues/9)
 
-- select team page theme and create page
+- select team page theme and create [page](https://18-2-skku-oss.github.io/2018-2-OSS-L1/)
 
 - [Discussion](https://github.com/18-2-SKKU-OSS/2018-2-OSS-L1/issues/21) on team page components
 
 - [Resolving](https://github.com/18-2-SKKU-OSS/2018-2-OSS-L1/issues/7) errors when make commit
 
-- commit bogo sorting directory
+- commit bogo sorting [directory](https://github.com/18-2-SKKU-OSS/2018-2-OSS-L1/tree/master/src/algorithms/sorting/bogo-sort)
 
-- commit huffman coding directory
+- commit huffman coding [directory](https://github.com/18-2-SKKU-OSS/2018-2-OSS-L1/tree/master/src/algorithms/uncategorized/huffman-coding)
 
 
