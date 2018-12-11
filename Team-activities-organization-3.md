@@ -14,15 +14,15 @@
 - README.ko-KR 번역 수정 및 [Pullrequest](https://github.com/trekhleb/javascript-algorithms/pull/255) to original project
 
 ## 2018.12.08
-- add sleepsort
-- add Bipartite Matching 
+- add [sleepsort](https://github.com/18-2-SKKU-OSS/2018-2-OSS-L1/tree/master/src/algorithms/sorting/sleep-sort)
+- add [Bipartite Matching](https://github.com/18-2-SKKU-OSS/2018-2-OSS-L1/tree/master/src/algorithms/graph/bipartite-matching)
 - edit wierd grammar and supplement in explain of Read me ko and [Pullrequest](https://github.com/trekhleb/javascript-algorithms/pull/260) to origin project
 - add Japaneses ReadMe and [pullrequest](https://github.com/18-2-SKKU-OSS/2018-2-OSS-L1/pull/29)
 - node_modules를 잘못하여 프로젝트에 올렸다 다시 내렸고, 해당 내용을 [이슈](https://github.com/18-2-SKKU-OSS/2018-2-OSS-L1/issues/31)로 등록
 - add astar algorithm and [Pullrequest](https://github.com/trekhleb/javascript-algorithms/pull/256) to original project
 
 ## 2018.12.09
-- add CCW algorithm
+- add [CCW algorithm](https://github.com/18-2-SKKU-OSS/2018-2-OSS-L1/tree/master/src/algorithms/math/CounterClockWise)
 - add Italian ReadMe and [pullrequest](https://github.com/18-2-SKKU-OSS/2018-2-OSS-L1/pull/34)
 - 팀 페이지에 팀원들의 알고리즘에 대한 글이 모두 등록됨.
 - add Lowest Common Ancestor algorithm and [Pullrequest](https://github.com/trekhleb/javascript-algorithms/pull/258) to original project
