@@ -19,6 +19,8 @@ README.ko-KR 보완
 
 Add Bogo-sort Algorithm
 
+Add Bogo-Bogo-sort Algorithm
+
 Add Edit-Distance Algorithm
 
 팀 페이지에 각 알고리즘에 대한 설명 작성
