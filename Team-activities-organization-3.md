@@ -6,9 +6,9 @@
 - 개인 별 알고리즘 추가 및 팀원 [코드 리뷰](https://github.com/18-2-SKKU-OSS/2018-2-OSS-L1/pull/23) 진행
 
 ## 2018.12.06
-- 태그 관리 이슈 등록 : 팀원들끼리 다른 태그를 사용하는 경우가 많아 통일하기로 이슈를 등록함.
-- 변경된 테마로 팀 페이지 생성
-- 팀페이지에 팀원 포스트 저자 등록 시작
+- 태그 관리 이슈 등록 : 팀원들끼리 다른 태그를 사용하는 경우가 많아 통일하기로 [이슈를 등록](https://github.com/18-2-SKKU-OSS/2018-2-OSS-L1/issues/8)함.
+- 변경된 테마로 [팀 페이지](https://18-2-skku-oss.github.io/2018-2-OSS-L1/) 생성
+- 팀페이지에 팀원 포스트 [저자 등록](https://18-2-skku-oss.github.io/2018-2-OSS-L1/about) 시작
 
 ## 2018.12.07
 - README.ko-KR 번역 수정 및 [Pullrequest](https://github.com/trekhleb/javascript-algorithms/pull/255) to original project
