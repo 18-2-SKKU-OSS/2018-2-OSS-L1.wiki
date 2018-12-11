@@ -17,7 +17,13 @@ README.ko-KR 보완
 # 류민재
 ### 2015310965 / lminjae0313@gmail.com / MinjaeLyou
 
-Add Bogo/Bogobogo Sort
+Add Bogo-sort Algorithm
+
+Add Edit-Distance Algorithm
+
+팀 페이지에 각 알고리즘에 대한 설명 작성
+
+팀 페이지에 팀 활동에 대한 포스트 작성
 
 # 김윤지
 ### 2016312595 / yunjiyunji1@naver.com / yunjiyunji
