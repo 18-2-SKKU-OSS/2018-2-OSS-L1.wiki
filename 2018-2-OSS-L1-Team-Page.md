@@ -44,9 +44,9 @@ Add Sleep Sort algorithm
 
 EDIT and UPDATE ReadMe.ko-KR.md
 
-ADD ReadMe.ja-JP.md
+Add ReadMe.ja-JP.md
 
-ADD ReadMe.it-IT.md
+Add ReadMe.it-IT.md
 
 위키 내용 정리 및 링크추가
 
@@ -55,6 +55,6 @@ ADD ReadMe.it-IT.md
 
 Add Bipartite Matching
 
-ADD CCW Algorithm
+Add CCW Algorithm
 
 해당 알고리즘에 대한 Page 생성
