@@ -63,6 +63,8 @@ Add ReadMe.it-IT.md
 # 김장영
 ### 2014314068 / kjy276@naver.com / kjy276
 
+추가할 알고리즘 조사 및 역할 분배
+
 Add Bipartite Matching
 
 Add CCW Algorithm
