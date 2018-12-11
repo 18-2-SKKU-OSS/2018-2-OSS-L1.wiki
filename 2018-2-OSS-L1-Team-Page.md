@@ -20,7 +20,7 @@ README.ko-KR 보완
 Add Bogo/Bogobogo Sort
 
 # 김윤지
-### 2016312595 / gunvo88@naver.com / yunjiyunji
+### 2016312595 / yunjiyunji1@naver.com / yunjiyunji
 
 허프만 코딩 알고리즘 추가
 
@@ -33,6 +33,7 @@ Jekyll을 이용하여 팀 정적 페이지 생성
 팀 페이지 관리 및 게시글 작성
 
 위키 내용 추가 및 관리
+
 
 # 김민기
 ### 2014313107 / rlaalsrl7777@gmail.com / Minki-Kim95
