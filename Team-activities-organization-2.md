@@ -6,9 +6,9 @@
 
 ## 2018.11.30
 
-- develop own algorithms
+- start to develop own algorithms
 
-- commit own algorithm directories and readme file
+- start to commit own algorithm directories and readme file
 
 ## 2018.12.01
 
