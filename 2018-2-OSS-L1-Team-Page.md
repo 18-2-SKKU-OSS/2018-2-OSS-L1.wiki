@@ -25,6 +25,8 @@ Add Edit-Distance Algorithm
 
 Bogo-sort에 대해 기존 프로젝트에 풀리퀘스트 생성
 
+Search 알고리즘 리드미 번역(Binary Search, Interpolation Search)
+
 팀 페이지에 각 알고리즘에 대한 설명 작성
 
 팀 페이지에 팀 활동에 대한 포스트 작성
