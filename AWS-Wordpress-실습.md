@@ -1,5 +1,5 @@
 # OSS L1 11/13일 실습내용
-http://18.224.1.187/wordpress/
+Link: http://18.224.1.187/wordpress/
 
 
 ## 발생 이슈 및 해결 내용(AWS/Wordpress 실습 중)
